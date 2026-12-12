@@ -653,6 +653,8 @@ By understanding version control concepts and practising commands such as `git a
 
 Learning Git and GitHub is not limited to using commands. It also involves developing good habits such as writing meaningful commit messages, reviewing changes, maintaining organized branches, and collaborating responsibly.
 
+##
+
 ## References
 
 1. [Official Git Documentation](https://git-scm.com/doc)
